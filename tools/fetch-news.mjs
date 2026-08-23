@@ -94,6 +94,25 @@ const PINNED = [
  */
 const MANUAL = [
   {
+    /* From the title slide in the photograph; there is no EXIF on the file. */
+    date: '2026-08-21',
+    title: 'Hagar Hendy Defends Dissertation',
+    /* A defence is an event, not an article — there is nowhere to link. */
+    linkTitle: false,
+    /* Photographed in the room, so there is no URL to fetch it from; the file is
+       committed alongside the scraped thumbnails and named here directly. */
+    image: 'assets/news/hagar-hendy-dissertation-defense.jpg',
+    /* Same crop at 1620x1080 for the enlarged view — the 540px thumbnail the
+       list uses has nothing to zoom into. */
+    imageLarge: 'assets/news/hagar-hendy-dissertation-defense-large.jpg',
+    /* Deliberately does not say who is who — that is not readable from the
+       photograph, and a wrong name in alt text is worse than none. */
+    imageAlt: 'Two people standing either side of a screen showing the dissertation defence title slide.',
+    summary: 'Brain Lab and RIT ECE doctoral candidate Hagar Hendy has successfully defended her dissertation, “Time-Domain Circuit Design Techniques for Neuromorphic Computing.” Hagar’s work advances the efficiency and reliability of time-domain computing for edge AI. Congratulations, Dr. Hendy!',
+    summaryHtml: 'Brain Lab and RIT ECE doctoral candidate Hagar Hendy has successfully defended her dissertation, “Time-Domain Circuit Design Techniques for Neuromorphic Computing.” Hagar’s work advances the efficiency and reliability of time-domain computing for edge AI. Congratulations, Dr. Hendy!',
+    announce: true,
+  },
+  {
     /* From the photograph's EXIF capture time, 5 Aug 2026 16:15. */
     date: '2026-08-05',
     title: 'Karthik Kumar Defends Thesis on Efficient Spike-Based Learning',

@@ -94,6 +94,17 @@ const PINNED = [
  */
 const MANUAL = [
   {
+    /* The council meeting date, given by hand. */
+    date: '2026-09-08',
+    title: 'Dr. Merkel Presents to the Rochester Museum and Science Center Council',
+    url: 'https://rmsc.org/',
+    /* A talk, not an article — the only link is the RMSC, inline in the text. */
+    linkTitle: false,
+    summary: 'Dr. Merkel joined the Rochester Museum and Science Center Council’s monthly meeting to discuss the state of artificial intelligence, the exciting opportunities ahead, and how the Brain Lab is addressing some of the significant challenges related to AI resource cost and trustworthiness.',
+    summaryHtml: 'Dr. Merkel joined the <a href="https://rmsc.org/">Rochester Museum and Science Center</a> Council’s monthly meeting to discuss the state of artificial intelligence, the exciting opportunities ahead, and how the Brain Lab is addressing some of the significant challenges related to AI resource cost and trustworthiness.',
+    announce: true,
+  },
+  {
     /* From the title slide in the photograph; there is no EXIF on the file. */
     date: '2026-08-21',
     title: 'Hagar Hendy Defends Dissertation',
